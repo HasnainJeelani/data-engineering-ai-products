@@ -1,0 +1,25 @@
+[project]
+name = "autodrift"
+version = "0.1.0"
+description = "AI-powered data drift detection and auto-remediation engine"
+authors = [{ name = "Hasnain Jeelani" }]
+requires-python = ">=3.9"
+
+dependencies = [
+  "pandas",
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "pydantic",
+  "fastapi",
+  "uvicorn",
+  "pyyaml",
+  "rich",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "black", "ruff"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
