@@ -1,0 +1,5 @@
+schema_drift:
+  allow_new_columns: false
+
+null_rate_drift:
+  threshold: 0.05

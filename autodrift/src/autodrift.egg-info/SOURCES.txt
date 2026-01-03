@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/autodrift.egg-info/PKG-INFO
+src/autodrift.egg-info/SOURCES.txt
+src/autodrift.egg-info/dependency_links.txt
+src/autodrift.egg-info/requires.txt
+src/autodrift.egg-info/top_level.txt
+src/autodrift/core/engine.py
+src/autodrift/detectors/base.py
+src/autodrift/utils/logger.py
