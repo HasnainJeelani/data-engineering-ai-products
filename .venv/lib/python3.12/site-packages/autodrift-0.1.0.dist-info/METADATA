@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: autodrift
+Version: 0.1.0
+Summary: AI-powered data drift detection and auto-remediation engine
+Author: Hasnain Jeelani
+Requires-Python: >=3.9
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Requires-Dist: pydantic
+Requires-Dist: fastapi
+Requires-Dist: uvicorn
+Requires-Dist: pyyaml
+Requires-Dist: rich
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Requires-Dist: black; extra == "dev"
+Requires-Dist: ruff; extra == "dev"
