@@ -8,8 +8,18 @@ class FreshnessDriftDetector(DriftDetector):
         self.max_delay_minutes = max_delay_minutes
 
     def detect(self, reference_df, current_df) -> DriftResult:
-        latest_ts = current_df[self.timestamp_column].max()
+        if self.timestamp_column not in current_df.columns:
+            return DriftResult(
+                detector="freshness_drift",
+                is_drift=True,
+                metric=None,
+                threshold=self.max_delay_minutes,
+                details={
+                    "error": f"Timestamp column '{self.timestamp_column}' not found"
+                },
+            )
 
+        latest_ts = current_df[self.timestamp_column].max()
         now = datetime.now(timezone.utc)
         delay_minutes = (now - latest_ts).total_seconds() / 60
 
