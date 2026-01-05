@@ -3,3 +3,10 @@ schema_drift:
 
 null_rate_drift:
   threshold: 0.05
+
+volume_drift:
+  threshold_pct: 0.2
+
+freshness_drift:
+  timestamp_column: event_ts
+  max_delay_minutes: 60
