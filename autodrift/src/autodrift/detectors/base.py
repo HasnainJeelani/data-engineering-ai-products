@@ -2,12 +2,16 @@ from abc import ABC, abstractmethod
 from pydantic import BaseModel
 
 
+from pydantic import BaseModel
+from typing import Optional, Dict, Any
+
+
 class DriftResult(BaseModel):
     detector: str
     is_drift: bool
-    metric: float
-    threshold: float
-    details: dict = {}
+    metric: Optional[float] = None
+    threshold: Optional[float] = None
+    details: Dict[str, Any]
 
 
 class DriftDetector(ABC):
